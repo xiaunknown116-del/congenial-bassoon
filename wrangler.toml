@@ -1,0 +1,13 @@
+name = "misty-king-945f"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+ENVIRONMENT = "production"
+LEGAL_ENTITY = "Apex Capital Web LLC"
+PRIMARY_DOMAIN = "apexcapitalweb.com"
+
+routes = [
+  { pattern = "apexcapitalweb.com/*", zone_name = "apexcapitalweb.com" },
+  { pattern = "www.apexcapitalweb.com/*", zone_name = "apexcapitalweb.com" }
+]
